@@ -1,0 +1,15 @@
+<div class="success-wrapper">
+  <div class="success-card">
+    <div class="icon-circle">
+      <span class="check-mark">✓</span>
+    </div>
+    <h1>¡Inicio de Sesión Exitoso!</h1>
+    <p>¡Bienvenido de nuevo, {{ nombreUsuario }}!</p>
+
+    <button (click)="irAlFormulario()" class="btn-continue">
+      Continuar al Sistema
+    </button>
+    
+    <button (click)="logout()" class="btn-secondary">Cerrar sesión</button>
+  </div>
+</div>

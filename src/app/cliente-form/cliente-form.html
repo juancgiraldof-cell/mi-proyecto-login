@@ -1,0 +1,76 @@
+<div class="form-wrapper">
+  <div class="form-container">
+    <div class="form-header">
+      <h2>Registro de Cliente</h2>
+      <p>Ingrese los datos para guardar en la base de datos</p>
+    </div>
+    
+    <form (ngSubmit)="guardarCliente()" #formCliente="ngForm">
+      <div class="grid-form">
+        <div class="input-group">
+          <label>Nombre</label>
+          <input type="text" [(ngModel)]="cliente.nombre" name="nombre" required placeholder="Ej: Juan">
+        </div>
+
+        <div class="input-group">
+          <label>Apellido</label>
+          <input type="text" [(ngModel)]="cliente.apellido" name="apellido" required placeholder="Ej: Pérez">
+        </div>
+
+        <div class="input-group">
+          <label>Cédula</label>
+          <input type="text" [(ngModel)]="cliente.cedula" name="cedula" required placeholder="1053...">
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" [(ngModel)]="cliente.email" name="email" placeholder="usuario@uam.edu.co">
+        </div>
+
+        <div class="input-group">
+          <label>Teléfono</label>
+          <input type="text" [(ngModel)]="cliente.telefono" name="telefono" placeholder="300...">
+        </div>
+
+        <div class="input-group">
+          <label>Sexo</label>
+          <select [(ngModel)]="cliente.sexo" name="sexo">
+            <option value="" disabled selected>Seleccione...</option>
+            <option value="M">Masculino</option>
+            <option value="F">Femenino</option>
+            <option value="O">Otro</option>
+          </select>
+        </div>
+        <div class="input-group">
+  <label>Estado Civil</label>
+  <select [(ngModel)]="cliente.estado_civil" name="estado_civil">
+    <option value="" disabled selected>Seleccione...</option>
+    <option value="Soltero">Soltero/a</option>
+    <option value="Casado">Casado/a</option>
+    <option value="Divorciado">Divorciado/a</option>
+    <option value="Viudo">Viudo/a</option>
+  </select>
+</div>
+
+<div class="input-group">
+  <label>Nacionalidad</label>
+  <input type="text" [(ngModel)]="cliente.nacionalidad" name="nacionalidad" placeholder="Ej: Colombiana">
+</div>
+
+        <div class="input-group">
+          <label>Fecha de Nacimiento</label>
+          <input type="date" [(ngModel)]="cliente.fecha_nacimiento" name="fecha_nacimiento">
+        </div>
+
+        <div class="input-group full-width">
+          <label>Dirección</label>
+          <input type="text" [(ngModel)]="cliente.direccion" name="direccion" placeholder="Calle 123 #...">
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit" [disabled]="!formCliente.valid">
+        Guardar en MySQL
+      </button>
+    </form>
+  </div>
+</div>

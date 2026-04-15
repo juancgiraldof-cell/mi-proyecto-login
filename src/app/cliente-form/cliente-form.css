@@ -1,0 +1,119 @@
+
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+  background: radial-gradient(circle, #0f2027 0%, #203a43 50%, #2c5364 100%);
+}
+
+
+.form-container {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 12px;
+  border-top: 8px solid #d4af37; 
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 850px;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+
+.form-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.form-header h2 {
+  color: #1a2a6c;
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.form-header p {
+  color: #576574;
+  font-style: italic;
+}
+
+
+.input-group label {
+  color: #1a2a6c;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.input-group input, 
+.input-group select {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  padding: 12px;
+  color: #2c3e50;
+  transition: all 0.3s;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+  background-color: #fff;
+  border-color: #d4af37; 
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+  outline: none;
+}
+
+
+.btn-submit {
+  grid-column: span 2;
+  background: #1a2a6c;
+  color: #d4af37; 
+  padding: 16px;
+  border: 2px solid #d4af37;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: all 0.4s;
+}
+
+.btn-submit:hover {
+  background: #d4af37;
+  color: #1a2a6c;
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.btn-submit:disabled {
+  background: #bdc3c7;
+  color: #ecf0f1;
+  border-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+
+.grid-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 650px) {
+  .grid-form { grid-template-columns: 1fr; }
+  .full-width, .btn-submit { grid-column: span 1; }
+}
